@@ -1,4 +1,5 @@
 """Churn risk predictor — Gradio demo for the trained model (run train.py first)."""
+import os
 from pathlib import Path
 
 import gradio as gr
@@ -75,4 +76,5 @@ with gr.Blocks(title="Churn Risk Predictor") as demo:
     demo.load(predict, inputs, out)
 
 if __name__ == "__main__":
-    demo.launch()
+    # 0.0.0.0 + $PORT so it also runs on hosts like Render; locally it opens on http://127.0.0.1:7860
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
