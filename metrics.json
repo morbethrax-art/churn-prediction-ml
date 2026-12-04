@@ -1,0 +1,26 @@
+{
+  "model": "Logistic Regression",
+  "cv_roc_auc": {
+    "Logistic Regression": 0.8455,
+    "Random Forest": 0.8452,
+    "Gradient Boosting": 0.8385
+  },
+  "test_roc_auc": 0.8416,
+  "test_pr_auc": 0.6342,
+  "test_f1": 0.6189,
+  "threshold": 0.553,
+  "baseline_churn_rate": 0.2654,
+  "churn_recall": 0.7513,
+  "churn_precision": 0.5262,
+  "churners_caught_in_top_20pct": 0.4947,
+  "top_drivers": {
+    "tenure": 0.1528,
+    "Contract": 0.0369,
+    "InternetService": 0.0254,
+    "MonthlyCharges": 0.0199,
+    "TotalCharges": 0.0102,
+    "OnlineSecurity": 0.0038,
+    "TechSupport": 0.0036,
+    "PaymentMethod": 0.0033
+  }
+}

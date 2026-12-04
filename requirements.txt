@@ -1,0 +1,6 @@
+gradio>=5
+scikit-learn>=1.6
+pandas
+numpy
+joblib
+matplotlib
